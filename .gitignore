@@ -9,3 +9,17 @@ songs/
 
 *.srt
 *.TextGrid
+
+consensus/
+oracles/
+mms/
+xlsr/
+stemkeys.json
+.git-data/
+.venv-export/
+.claude/
+*.mlmodelc/
+*.mlpackage/
+*.zip
+*.log
+sample.txt
