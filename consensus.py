@@ -7,7 +7,7 @@
 import os, re, glob, json, unicodedata, itertools
 HERE = os.path.dirname(os.path.abspath(__file__))
 ICLOUD = '/Users/matthewmorrone/Library/Mobile Documents/com~apple~CloudDocs/Documents/subtitles'
-FIX = '/Users/matthewmorrone/Projects/Kioku/KiokuTests/Fixtures/alignment'
+FIX = os.path.join(HERE, 'fixtures')
 OUT = os.path.join(HERE, 'consensus'); os.makedirs(OUT, exist_ok=True)
 CONFIRM = 0.25
 FAMILY = {'W1': 'whisper', 'W0': 'whisper', 'X': 'xlsr', 'M': 'mms'}

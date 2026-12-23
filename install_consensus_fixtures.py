@@ -1,9 +1,10 @@
-# Installs consensus/<title>.srt as Kioku alignment fixtures. A song's fixture is found by matching
+# Installs consensus/<title>.srt as Kioku alignment fixtures in fixtures/, which belongs to the private
+# alignment-data repo; Kioku's test build copies them from there. A song's fixture is found by matching
 # its lyric text (oracles/<title>.txt) to an existing <slug>.note.txt; songs without a fixture get
 # one created from the oracle mp3/txt and the tsukiiro tolerance file.
 import os, re, glob, shutil, unicodedata, pykakasi
 HERE = os.path.dirname(os.path.abspath(__file__))
-D = '/Users/matthewmorrone/Projects/Kioku/KiokuTests/Fixtures/alignment'
+D = os.path.join(HERE, 'fixtures')
 kks = pykakasi.kakasi()
 def norm(s): return re.sub(r'\s+', '', unicodedata.normalize('NFKC', s))
 notes = {norm(open(p, encoding='utf-8').read()): os.path.basename(p)[:-9] for p in glob.glob(f'{D}/*.note.txt')}

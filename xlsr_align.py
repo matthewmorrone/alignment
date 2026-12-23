@@ -9,7 +9,7 @@ from transformers import Wav2Vec2ForCTC, Wav2Vec2Processor
 T = '/Users/matthewmorrone/Projects/alignment'
 HERE = os.path.dirname(os.path.abspath(__file__))
 O = os.path.join(HERE, 'oracles'); OUT = os.path.join(HERE, 'xlsr'); os.makedirs(OUT, exist_ok=True)
-FIX = '/Users/matthewmorrone/Projects/Kioku/KiokuTests/Fixtures/alignment'
+FIX = os.path.join(HERE, 'fixtures')
 MODEL = 'jonatasgrosman/wav2vec2-large-xlsr-53-japanese'
 SR = 16000; WIN = 30.0; OVL = 2.0; FRAME = 0.02
 kks = pykakasi.kakasi()
